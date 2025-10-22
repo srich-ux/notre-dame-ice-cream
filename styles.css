@@ -1,0 +1,48 @@
+/* Minimal, responsive styles */
+:root{
+  --blue:#0c2340;
+  --gold:#ae9142;
+  --ink:#1a1a1a;
+  --paper:#f7f7f5;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+
+.site-header{background:white;border-bottom:1px solid #e5e7eb}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:40px;height:40px;border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font-weight:700;border-radius:6px}
+.brand-text{line-height:1}
+.brand-kicker{font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.brand-name{font-family:'Crimson Text', Georgia, serif;font-weight:700;color:var(--blue);font-size:18px}
+.nav a{margin-left:16px;text-decoration:none;color:var(--ink);font-weight:600}
+.nav a:hover{text-decoration:underline}
+
+.banner{background:var(--blue);color:white;text-align:center;font-family:'Crimson Text', Georgia, serif;font-size:36px;padding:16px 0;letter-spacing:.03em}
+.banner .amp{font-style:italic;color:var(--gold)}
+
+.card{background:white;margin:32px auto;border:1px solid #e5e7eb;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.eyebrow{color:var(--gold);font-weight:700;margin:24px 24px 0}
+.title{font-family:'Crimson Text', Georgia, serif;font-size:44px;line-height:1.15;margin:8px 24px 0;color:var(--blue)}
+.figure{margin:24px}
+.figure img{width:100%;height:auto;border-radius:12px;border:1px solid #ececec;display:block}
+.figure figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+.copy{padding:0 24px 24px}
+.cta-row{display:flex;gap:12px;margin:16px 0 8px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;border:2px solid var(--blue)}
+.btn.primary{background:var(--blue);color:white}
+.btn.primary:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--blue)}
+.btn.ghost:hover{background:#eef2ff}
+.note{background:#fafafa;border-left:4px solid var(--gold);padding:12px 14px;border-radius:8px;margin-top:8px;color:#374151}
+
+.site-footer{padding:24px 0;border-top:1px solid #e5e7eb;color:var(--muted);text-align:center;margin-top:40px}
+
+/* Responsive tweaks */
+@media (max-width:640px){
+  .banner{font-size:28px}
+  .title{font-size:34px}
+}
